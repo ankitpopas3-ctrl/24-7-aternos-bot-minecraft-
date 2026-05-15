@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Weaponssmpfun.aternos.me",
-    "port": 56177,
+    "ip": "FriensdSMP_S12.aternos.me",
+    "port": 11395,
     "version": "1.20.1",
     "try-creative": false
   },
